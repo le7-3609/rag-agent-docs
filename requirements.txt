@@ -1,0 +1,17 @@
+# ── Core LlamaIndex (modular 0.10+ package layout) ─────────────────────────
+llama-index-core>=0.10.0
+llama-index-embeddings-cohere>=0.2.0
+llama-index-llms-cohere>=0.2.0
+llama-index-vector-stores-pinecone>=0.2.0
+llama-index-postprocessor-cohere-rerank>=0.2.0
+
+# ── Cloud services ────────────────────────────────────────────────────────
+pinecone>=3.0.0            # Pinecone vector database SDK
+cohere>=5.0.0              # Cohere AI SDK
+
+# ── UI ────────────────────────────────────────────────────────────────────
+gradio>=4.44.0             # Gradio web UI (4.x+ or 5.x both work)
+
+# ── Utilities ─────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0       # Load .env files
+pandas>=2.0.0              # Tabular data display in Gradio
